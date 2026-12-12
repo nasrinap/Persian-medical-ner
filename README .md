@@ -3,8 +3,7 @@
 A hand-annotated named-entity-recognition (NER) dataset for **Persian medical text**, with two entity types: `DISEASE` and `DRUG`.
 Built with a written annotation guideline, two independent annotators, inter-annotator agreement measurement and adjudication.
 
-> Course project, (December 2026).
-> Authors: Nasrin Abdipour, Mohammad Jokar.
+> Authors: Nasrin Abdipour, Mohammad Jokar (December 2026).
 
 ## Overview
 

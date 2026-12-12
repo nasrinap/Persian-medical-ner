@@ -165,5 +165,9 @@ Both contributors took part in the annotation process. They independently annota
 Course project for *Advanced Natural Language Processing*, instructor: Dr. Shahla Nemati.
 
 ## Contact
+## Contact
 
-Open an issue in this repository.
+For questions or feedback, please open an issue in this repository, or contact the authors on GitHub:
+
+- Nasrin Abdipour: [@nasrinap](https://github.com/nasrinap)
+- Mohammad Jokar: [@moh-jowkar](https://github.com/moh-jowkar))

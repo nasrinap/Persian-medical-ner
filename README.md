@@ -165,7 +165,6 @@ Both contributors took part in the annotation process. They independently annota
 Course project for *Advanced Natural Language Processing*, instructor: Dr. Shahla Nemati.
 
 ## Contact
-## Contact
 
 For questions or feedback, please open an issue in this repository, or contact the authors on GitHub:
 

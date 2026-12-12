@@ -127,7 +127,7 @@ See `guideline_v2.pdf` for the complete rules and borderline cases.
 
 ## Next steps
 
-Train/dev/test split, a ParsBERT baseline, and F1 evaluation.
+
 
 ## License
 

@@ -87,8 +87,8 @@ for e in ex["entities"]:
 | `origin` | Annotator(s) | Sentences | Entities |
 |---|---|---|---|
 | `shared` | Nasrin Abdipour and Mohammad Jokar (adjudicated) | 200 | 178 |
-| `mine` | Nasrin Abdipour | 400 | 366 |
-| `partner` | Mohammad Jokar | 400 | 308 |
+| `1` | Nasrin Abdipour | 400 | 366 |
+| `2` | Mohammad Jokar | 400 | 308 |
 
 ## How the dataset was built
 
